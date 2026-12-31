@@ -1,5 +1,5 @@
-Quicksy is a spin off of the popular XMPP client Monal with automatic contact discovery.
+Quicksy é um spin-off do popular cliente XMPP Monal, com deteção automática de contactos.
 
-You sign up with your phone number and Quicksy will automatically — based on the phone numbers in your address book — suggest possible contacts to you. Under the hood Quicksy is a full-fledged XMPP client that lets you communicate with any user on any publicly federating server. Likewise users on Quicksy can be contacted from the outside simply by adding +phonenumber@quicksy.im to your contact list.
+Regista-se com um número de telefone e o Quicksy irá automaticamente — baseado nos números de telefone do seu livro de endereços — sugerir-lhe contactos possíveis. Debaixo do capô Quicksy é um cliente XMPP completo que lhe permite comunicar com qualquer utilizador em qualquer servidor federalizado. Da mesma maneira utilizadores Quicksy podem ser contactados a partir do exterior simplesmente ao adicionar +númerodetelefone@quicksy.im à sua lista de contactos.
 
-Aside from the contact sync the user interface is deliberately as close to Monal as possible. This allows users to eventually migrate from Quicksy to Monal without having to relearn how the app works.
+Para além da sincronização de contactos a interface de utilizador é propositadamente o mais parecida possível com o Monal. Isto permite que os utilizadores eventualmente migrem do Quicksy para o Monal sem terem que reaprender como é que a aplicação funciona.
