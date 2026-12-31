@@ -1,19 +1,19 @@
-There has never been a better time to get into XMPP, a free public chat network no one controls or owns. Monal is a fast and user friendly way to use XMPP. Just download the app,  login or register and you are ready to chat in minutes. It looks and works the way other apps do, so there is no need to “learn XMPP” or even care what it is.
+Nunca houve uma melhor altura para utilizar XMPP, uma rede de chat público que ninguém controla ou é dono. Monal é uma maneira rápida e amiga do utilizador para utilizar XMPP. Basta transferir a aplicação,  inicie sessão ou registe e está pronto a conversar em minutos. Parece-se e funciona da mesma maneira que outras aplicações, e por isso não precisa de “aprender XMPP” ou sequer se preocupar o que isso é.
 
-Notable features:
-- Open Source
-- No Ads! Strong focus on privacy. Does not phone home and does not have software "metrics" 
-- Does not read any personal information
-- With a direct connection to your server, your password and all other info are never sent to a third-party
-- OMEMO encrypted chat
-- Will work with corporate XMPP servers that require VPN
-- Multi user chat (MUC) support for group chats
+Características notáveis:
+- Código fonte aberto
+- Sem anúncios! Foco forte em privacidade. Não telefona para casa e não tem "métricas" de software 
+- Não lê qualquer informação pessoal 
+- Com uma conexão direta ao seu servidor, a sua palavra-passe e qualquer outra informação nunca é enviada para terceiros
+- Conversas encriptadas OMEMO
+- Funciona com servidores empresariais XMPP que exigem VPN
+- Suporte para conversas com múltiplos utilizadores (MUC) para conversas de grupo
 
-Implements certain XMPP extensions intended to improve mobile communication:
-- XEP-0357: Push Notifications
-- XEP-0280: Message Carbons keep messages in synch between clients
-- XEP-0198: Stream Management to quickly reconnect
-- XEP-0199: XMPP Ping to maintain connections
-- XEP-0313: Message Archive Management to download chat history
-- XEP-0352: Client State Indication for dramatic reduction on power use
-- XEP-0363: HTTP File Upload to send images in conversations
+Implementa certas extensões XMPP com o objetivo de melhorar comunicação móvel:
+- XEP-0357: Envio de Notificações
+- XEP-0280: Carbons de Mensagens mantêm mensagens sincronizadas entre clientes
+- XEP-0198: Gestão de Stream para reconectar rapidamente
+- XEP-0199: XMPP Ping para manter conexões
+- XEP-0313: Gestão de Arquivos de Mensagem para descarregar histórico de conversa
+- XEP-0352: Indicação do Estado do Cliente para uma redução dramática de utilização de energia
+- XEP-0363: Envio de Ficheiro HTTP para enviar mensagens em conversas
